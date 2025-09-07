@@ -1,0 +1,415 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: rgb(240, 240, 240);
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.nav {
+  display: flex;
+  gap: 20px;
+}
+
+.nav a {
+  text-decoration: none;
+  color: black;
+  font-size: 16px;
+}
+
+.header-image {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.buy-button {
+  background-color: rgb(90, 61, 245);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 16px
+}
+
+.container {
+  display: flex;
+  width: 100%;
+}
+
+.sidebar {
+  background-color: rgb(240, 240, 240);
+  width: 200px;
+  padding: 20px;
+  box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  margin-bottom: 20px;
+  font-size: 18px;
+}
+
+.sidebar .active {
+  color: rgb(90, 61, 245);
+}
+
+.sidebar .sign-out {
+  color: rgb(217, 83, 79);
+}
+
+.main-content {
+  flex-grow: 1;
+  padding: 20px;
+  
+}
+
+.main-content h1 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.billing-card {
+  background-color: rgb(90, 61, 245);
+  color: white;
+  padding: 20px;
+  border: 10px;
+}
+
+.current-plan {
+  font-size: 14px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  opacity: 0.8;
+}
+
+.billing-card h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.features {
+  list-style: none;
+  padding: 0;
+}
+
+.features li {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+.features span {
+  margin-right: 10px;
+  color: rgb(255, 255, 255);
+}
+.money{
+  background-color: rgb(167, 167, 214);
+  height: 70px;
+  
+  display: flex;
+  flex-direction: row;
+  padding-top: 62px;
+ padding-left: 32px;
+}
+.per{
+  color: rgba(0, 0, 255, 0.957);
+  font-size: 22px;
+  text-align: start;
+}
+.manage{
+  color: blue;
+  font-size: 17px;
+  font-weight: bold;
+  margin-left: 420px;
+}
+
+/* Payment Method */
+
+.payment-methods {
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 20px;
+  background-color: rgb(255, 255, 255);
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.payment-methods h1 {
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+.payment-cards {
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+}
+
+.card {
+  flex: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  border: 1px solid rgb(224, 224, 224);
+  border-radius: 8px;
+  background-color: rgb(250, 250, 250);
+}
+
+.card-info {
+  text-align: left;
+}
+
+.card-title {
+  font-size: 18px;
+  color: rgb(90, 45, 248);
+  margin: 0;
+}
+
+.card-subtitle {
+  font-size: 14px;
+  color: rgb(117, 117, 117);
+  margin: 0;
+}
+
+.card-options span {
+  font-size: 20px;
+  cursor: pointer;
+  color: rgb(51, 51, 51);
+}
+
+/* Invoicves */
+
+.invoices {
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 20px;
+  background-color: rgb(255, 255, 255);
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.invoices h1 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead th {
+  text-align: left;
+  font-size: 14px;
+  color: rgb(117, 117, 117);
+  text-transform: uppercase;
+  padding-bottom: 10px;
+}
+
+tbody td {
+  font-size: 14px;
+  padding: 10px 0;
+  border-top: 1px solid rgb(224, 224, 224);
+}
+
+.status {
+  font-size: 18px;
+}
+
+.status.success {
+  color: rgb(40, 167, 69);
+  /* Green */
+}
+
+.status.failed {
+  color: rgb(220, 53, 69);
+  /* Red */
+}
+
+.strikethrough {
+  text-decoration: line-through;
+  color: rgb(117, 117, 117);
+}
+
+.download {
+  color: rgb(90, 45, 248);
+  /* Purple */
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.footer {
+  background-color: rgb(255, 255, 255);
+  padding: 20px 40px;
+  text-align: center;
+  color: rgb(51, 51, 51);
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.logo-section h1 {
+  font-size: 24px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.links-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  text-align: left;
+}
+
+.links-section li {
+  margin: 5px 0;
+}
+
+.links-section a {
+  text-decoration: none;
+  color: rgb(0, 0, 0);
+  font-size: 16px;
+}
+
+.links-section a:hover {
+  color: rgb(85, 85, 85);
+}
+
+.newsletter-section {
+  text-align: right;
+}
+
+.newsletter-section form {
+  display: flex;
+  align-items: center;
+}
+
+.newsletter-section input {
+  border: 1px solid rgb(204, 204, 204);
+  border-radius: 50px;
+  padding: 10px 20px;
+  font-size: 14px;
+  outline: none;
+  width: 200px;
+}
+
+.newsletter-section button {
+  background-color: rgb(90, 0, 240);
+  color: rgb(255, 255, 255);
+  border: none;
+  border-radius: 50%;
+  padding: 10px 15px;
+  cursor: pointer;
+  margin-left: -40px;
+  outline: none;
+}
+
+.newsletter-section button:hover {
+  background-color: rgb(58, 0, 200);
+}
+
+.footer-bottom {
+  font-size: 14px;
+  color: rgb(119, 119, 119);
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  border-top: 1px solid rgb(238, 238, 238);
+  padding-top: 10px;
+  text-align: end;
+}
+
+.social-links a {
+  text-decoration: none;
+  color: rgb(119, 119, 119);
+  margin: 0 10px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.social-links a:hover {
+  color: rgb(51, 51, 51);
+}
+
+
+@media screen and (max-width: 768px)
+{
+  
+  .sidebar{
+  
+    display: none;
+  
+  }
+  .nav a{
+    display: none;
+  }
+  .footer-container{
+    gap: 3rem;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+
+  }
+  .billing-card{
+    height: 350px;
+    width: 90%;
+  }
+ .main-content{
+  margin-left: 10%;
+  width: 50%;
+ }
+ .money{
+  display: flex;
+  flex-direction:column;
+ }
+ .manage{
+  margin-top: 10px;
+  margin-left: 50px;
+ }
+ .footer-bottom p{
+margin-left: 269px;
+ }
+}
+@media screen and (max-width: 480px){
+  
+.payment-cards {
+  display: flex;
+flex-direction: column;
+  gap: 20px;
+}
+.footer-container{
+  gap: 3rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.footer-bottom p{
+  margin-left: 140px;
+   }
+   .footer-bottom .social-links{
+    margin-left: 120px;
+   }
+}
